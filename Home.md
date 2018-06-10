@@ -15,4 +15,3 @@
         메소드를 추상메서드로 이 클래스를 상속 받는 Permanent, Temporary 클래스가 오버라이드 할수 있게 한다. 
      
 
-<iframe width="640" height="360" src="https://youtu.be/v-I43y0HA3c" frameborder="0" gesture="media" allowfullscreen=""></iframe>
